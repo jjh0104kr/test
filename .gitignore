@@ -1,0 +1,14 @@
+# 내 컴퓨터에서만 쓰는 설정
+.claude/
+.vscode/
+.idea/
+
+# 운영체제가 만드는 파일
+Thumbs.db
+desktop.ini
+.DS_Store
+
+# 임시 파일
+*.log
+*.tmp
+*.bak

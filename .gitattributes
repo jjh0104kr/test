@@ -1,0 +1,7 @@
+* text=auto eol=lf
+*.ps1 text eol=crlf
+*.jpg binary
+*.png binary
+
+# tools/build.ps1이 만드는 파일
+index.html linguist-generated=true -diff
